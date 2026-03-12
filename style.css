@@ -1,0 +1,25 @@
+:root{
+    --primary-color: rgb(142, 28, 11);
+    --secondary-color: rgb(70, 34, 34);
+    --background-color: rgba(111, 103, 110, 0.639);
+    --text-color: black;
+    --border-radius: 20px;
+    --font: 'Times New Roman', Times, serif;
+
+}
+body{
+    background-color: rgb(105, 43, 14); 
+}
+header{
+    height: 200px;
+    background-color: var(--primary-color);
+}
+main{
+    height: 600px;
+    background-color: var(--background-color);
+}
+footer{
+    height: 200px;
+    background-color: var(--secondary-color);
+    color: var(--secondary-color);
+}
