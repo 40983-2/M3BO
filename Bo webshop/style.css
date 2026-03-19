@@ -10,7 +10,7 @@ background:#f4f4f4;
 color:#333;
 }
 
-/* HEADER */
+/* header */
 
 header{
 background:#7b0000;
@@ -41,7 +41,7 @@ color:white;
 font-weight:bold;
 }
 
-/* HERO */
+/* hero */
 
 .hero{
 text-align:center;
@@ -68,7 +68,7 @@ text-decoration:none;
 border-radius:5px;
 }
 
-/* CTA */
+/* cta */
 
 .cta-special{
 text-align:center;
@@ -122,7 +122,7 @@ border:none;
 cursor:pointer;
 }
 
-/* PRODUCTEN */
+/* producten */
 
 .producten{
 padding:60px 20px;
@@ -159,7 +159,7 @@ font-weight:bold;
 color:#7b0000;
 }
 
-/* FOOTER */
+/* footer */
 
 footer{
 background:#222;
@@ -169,7 +169,7 @@ padding:20px;
 margin-top:40px;
 }
 
-/* RESPONSIVE */
+/* responsive */
 
 @media (max-width:900px){
 
